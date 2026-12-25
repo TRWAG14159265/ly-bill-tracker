@@ -1,0 +1,6 @@
+data/*.jsonl
+data/fetch_state_*.json
+data/*_raw.json
+__pycache__/
+*.pyc
+.DS_Store
